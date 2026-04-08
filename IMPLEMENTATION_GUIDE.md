@@ -204,3 +204,25 @@ robotwin-annotator/
 2. 动作曲线数据来源是 manifest 内嵌还是单独文件路径。
 
 其余按本文件默认约定即可开工。
+
+---
+
+## 13. Codex 追溯信息（供后续续接）
+
+以下信息可用于后续让 Codex 快速接续本次工作：
+
+- 仓库：`/home/ZGGY/robotwin-annotator`
+- 远程：`git@github.com:GuangyuZhuge/robotwin-annotator.git`
+- 分支：`master`
+- 初始化提交：`724c718` (`chore: initialize robotwin annotator project`)
+- 指南提交：`3d3f697` (`docs: add implementation guide for annotation tool`)
+
+本次需求来源文档（上游项目）：
+
+- `/home/ZGGY/lingbotva/doc/robotwin数据集标注软件生成方案.md`
+- `/home/ZGGY/lingbotva/doc/阶段动作误差与cutoff_idx关系_证明实验完整方案.md`
+
+说明：
+
+- 当前环境无法提供独立“对话会话码”供外部检索。
+- 如需续接，请在新对话中提供上述仓库路径 + 提交哈希，Codex 可直接定位上下文并继续开发。
